@@ -118,7 +118,7 @@ Route::get('/cars/create', [CarController::class, 'create']);
 Route::get('/cars/{id}/edit', [CarController::class, 'edit'])->name('cars.edit');
 //post routes bij elkaar
 Route::post('voertuigen', 'VoertuigController@opslaan');
-```
+
 6. Indentatie
 
 In de gehele codebase wordt 4 spaties gebruikt in plaats van tabs om code te structureren en in te springen.
