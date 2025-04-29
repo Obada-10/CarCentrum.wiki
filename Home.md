@@ -71,3 +71,9 @@ app) voor extra veiligheid.
 reviews. Kopers kunnen de status van hun bestellingen volgen.
 • Moderatieverbeteringen: o Moderatoren krijgen betere zoek- en filteropties om ongepaste
 inhoud snel te detecteren en te verwijderen.
+
+
+
+
+ERD voorbeeld
+![image](https://github.com/user-attachments/assets/72dca5e5-81dd-4692-b4a8-1c3ba84ec8e9)
