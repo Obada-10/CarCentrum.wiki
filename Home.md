@@ -76,3 +76,7 @@ inhoud snel te detecteren en te verwijderen.
 
 ERD voorbeeld
 ![image](https://github.com/user-attachments/assets/72dca5e5-81dd-4692-b4a8-1c3ba84ec8e9)
+
+
+Activiteitendiagrammen voorbeeld
+![image](https://github.com/user-attachments/assets/bd9db2ff-3f18-4d08-a15f-f4b0a8f04293)
