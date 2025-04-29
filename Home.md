@@ -80,3 +80,71 @@ ERD voorbeeld
 
 Activiteitendiagrammen voorbeeld
 ![image](https://github.com/user-attachments/assets/bd9db2ff-3f18-4d08-a15f-f4b0a8f04293)
+
+
+Code Conventies Document
+
+1. Basis Layout
+Maak altijd een `base.blade.php` bestand aan in de map `resources/views/layouts`. Dit bestand moet de basisstructuur van de website bevatten, inclusief de header en de footer. Andere Blade-templates moeten deze basislayout gebruiken door `@extends('layouts.base')` te gebruiken, zodat alles er consistent uitziet.
+
+2. Variabelen
+Variabelen worden in kleine letters geschreven en gescheiden door een underscore (_) indien de naam uit meerdere woorden bestaat.
+
+Voorbeeld:
+- Correct: `Create.blade.php`
+- Incorrect: `carToevoegen` of `Toevoegen`
+---
+
+3. Controller Namen
+Controllers worden benoemd met een hoofdletter aan het begin van elk woord. Indien de controller meerdere woorden bevat, wordt voor elk woord de eerste letter met een hoofdletter geschreven (PascalCase).
+
+Voorbeeld:
+- Correct: `CarController`
+- Incorrect: `carcontroller` of `car_Controller`
+
+4. Functies
+Functie namen beginnen altijd met een kleine letter. Indien de functienaam meerdere woorden bevat, worden de woorden gescheiden door een underscore (_).
+
+Voorbeeld:
+- Correct: `create / edit`
+- Incorrect: `ControleerGegevens` of `controleerGegevens` Code Conventies Document ## 1. Variabelen Variabelen worden in kleine letters 
+
+5. Web Routes
+Bij het definiëren van routes wordt onderscheid gemaakt tussen GET- en POST-methodes. Deze dienen apart vermeld te worden.
+
+Voorbeeld:
+//get routes bij elkaar
+Route::get('/cars/create', [CarController::class, 'create']);
+Route::get('/cars/{id}/edit', [CarController::class, 'edit'])->name('cars.edit');
+//post routes bij elkaar
+Route::post('voertuigen', 'VoertuigController@opslaan');
+```
+6. Indentatie
+
+In de gehele codebase wordt 4 spaties gebruikt in plaats van tabs om code te structureren en in te springen.
+
+7. Bestandsnamen
+
+Bestandsnamen worden in het Nederlands geschreven. Voor views of templates wordt gebruikgemaakt van underscores voor spaties tussen woorden. Het bestandstype wordt altijd aangegeven, zoals .blade.php voor Blade-templates in Laravel.
+Voorbeeld:
+•	Correct: cars / layouts
+•	Incorrect: CarsOverzicht.blade.php of autosOverzicht.blade.php
+Opmerking: Dit geldt niet voor controllers. Controllers worden benoemd zoals beschreven in Sectie 2.
+
+8. Tabellen Namen
+
+Tabelnamen in de database dienen duidelijk en beschrijvend te zijn, altijd in het meervoud en zonder afkortingen. Gebruik underscores om meerdere woorden te scheiden.
+Voorbeeld:
+•	Correct: autos / cars
+•	Incorrect: AutoModellen of car_models
+
+9. Algemene Conventies
+
+•	Alle namen (variabelen, functies, bestanden, routes) worden in het Nederlands geschreven.
+•	Het gebruik van afkortingen wordt vermeden om duidelijkheid te bevorderen.
+•	Duidelijke, beschrijvende namen zijn verplicht om leesbaarheid en onderhoudbaarheid te verbeteren.
+
+
+
+
+
